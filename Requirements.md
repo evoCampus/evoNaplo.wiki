@@ -1,4 +1,4 @@
-# Admin Dashobard
+# Admin Dashboard
 
 - The admin shall be able to add/update/delete students, mentors, teams, projects and semesters.
 - The admin shall be able to import data from XLS.
@@ -9,7 +9,7 @@
 - The mentor shall be able to see all students who are assigned to their teams.
 - The mentor shall be able to update the weekly meetings with attendance and notes.
 
-# Mentor Dashobard
+# Mentor Dashboard
 
 - The mentor shall be able to see all teams, projects and semesters they are assigned to easily.
 - The mentor shall be able to see all students who are assigned to their teams.
