@@ -1,3 +1,6 @@
+# General Usage
+- Users can register and log in with credentials/google auth
+
 # Admin Dashboard
 
 - The admin shall be able to add/update/delete students, mentors, teams, projects and semesters.
