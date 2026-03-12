@@ -21,3 +21,6 @@
 - The admin shall be able to import all the fields from the Google Forms form.
 - The admin shall be able to edit the imported data before saving.
 - The admin shall be able to save the imported and edited entries to the database.
+
+# Entity pages
+- Entitys' (student, mentor, project, teams, semester) data shall be displayed in a conspicuous way.
