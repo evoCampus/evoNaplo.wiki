@@ -49,7 +49,6 @@
     - internship state
       - have they applied?
       - are they currently an intern?
-    
     - if they want to stay with the current team/project 
   
 ## Mentor Data
@@ -57,8 +56,17 @@
   - contact information: name, email address, phone number
   - mentor profile in ppt format
 
+## Team Data
+- The application shall store the following information about teams:
+  - mentors
+  - students
 
-##
+## Project Data
+- The application shall store the following information about projects:
+  - name
+  - short description
+  - project links: GitHub, Trello, Figma
+  - mentos, students
 
 # Entity pages
 - Entitys' (student, mentor, project, teams, semester) data shall be displayed in a conspicuous way.
