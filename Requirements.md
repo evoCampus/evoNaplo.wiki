@@ -59,6 +59,7 @@
   - contact information: name, email address, phone number
   - mentor profile in ppt format
   - teams, projects
+  - semesters number, whether he is active currently
 
 ## Team Data
 
@@ -66,6 +67,7 @@
   - mentors
   - students
   - date and time of weekly meetings
+  - attendance
 
 ## Project Data
 
@@ -73,7 +75,7 @@
   - name
   - short description
   - project links: GitHub, Trello, Figma
-  - mentors, students
+  - teams
 
 # Entity pages
 - Entitys' (student, mentor, project, teams, semester) data shall be displayed in a conspicuous way.
