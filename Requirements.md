@@ -6,7 +6,7 @@
 
 - The admin shall be able to add/update/delete students, mentors, teams, projects and semesters.
 - The admin shall be able to import data from XLS.
-- The admin shall be able to export data to XLS.
+- The admin shall be able to export data to XLS (queried list with selectable fields).
 - The admin shall be able to see all students, mentors, teams, projects and semesters easily.
 - The admin shall be able to search all students, mentors, teams, projects and semesters easily.
 
